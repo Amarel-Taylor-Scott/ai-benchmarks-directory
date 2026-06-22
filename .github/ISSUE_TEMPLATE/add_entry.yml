@@ -1,0 +1,16 @@
+name: Add / update a benchmark
+description: Suggest a new benchmark/leaderboard or a correction
+labels: ["entry"]
+body:
+  - type: input
+    id: name
+    attributes: { label: Benchmark name }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Canonical paper / dataset / leaderboard URL }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: Maintainer, category, open?, status (license / Open dataset / Leaderboard), what it measures }
+    validations: { required: true }
