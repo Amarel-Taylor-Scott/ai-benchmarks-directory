@@ -1,10 +1,10 @@
-"""LLM Benchmarks & Leaderboards Directory — curated registry.
+"""LLM Benchmarks & Leaderboards Directory - curated registry.
 
-A catalog of the **benchmarks, datasets, and leaderboards** used to evaluate LLMs
-— knowledge/QA, reasoning, math, coding, multimodal, agentic tasks, and the
+A catalog of the **benchmarks, datasets, and leaderboards** used to evaluate LLMs:
+knowledge/QA, reasoning, math, coding, multimodal, agentic tasks, and the
 public leaderboards that aggregate results.
 
-This catalogs the benchmarks *themselves* — distinct from the eval *frameworks /
+This catalogs the benchmarks *themselves*, distinct from the eval *frameworks /
 harnesses* that run them. Each entry records: name, maintainer (org/author),
 category, a canonical link (paper, dataset, or leaderboard), an `open` flag, a
 status (license or "Open dataset" / "Leaderboard"), and a short note. Where a
@@ -53,7 +53,7 @@ class Benchmark:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public LLM benchmarks/leaderboards (links only).
+# Registry - curated, public LLM benchmarks/leaderboards (links only).
 # Exact licenses marked "Open dataset" where unverified; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 BENCHMARKS: list[Benchmark] = [
@@ -92,6 +92,10 @@ BENCHMARKS: list[Benchmark] = [
               "https://allenai.org/data/drop", True, "Open dataset",
               note="Discrete reasoning over paragraphs (reading comprehension).",
               tags=("reading", "reasoning")),
+    Benchmark("pacer-ach-safety-verifier", "Teleion Labs", Category.reasoning,
+              "https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier", True, "MIT",
+              note="Synthetic 128-item Analysis of Competing Hypotheses (ACH) adversarial + benign-twin benchmark and pre-split collision certifier.",
+              tags=("ach", "safety", "adversarial", "reasoning")),
 
     # --- Math ---
     Benchmark("GSM8K", "OpenAI", Category.math,
@@ -144,6 +148,10 @@ BENCHMARKS: list[Benchmark] = [
               "https://github.com/THUDM/AgentBench", True, "Open dataset",
               note="Multi-environment evaluation of LLMs as agents.",
               tags=("agents", "environments")),
+    Benchmark("Bad Investigator Multi-Hop Benchmark", "Teleion Labs", Category.agentic,
+              "https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark", True, "Open dataset",
+              note="Multi-hop investigative verification benchmark replaying red-team grades and evidence-grounded claim selections.",
+              tags=("multi-hop", "verification", "agents", "red-team")),
 
     # --- Leaderboards ---
     Benchmark("LMArena (Chatbot Arena)", "LMSYS / LMArena", Category.leaderboard,

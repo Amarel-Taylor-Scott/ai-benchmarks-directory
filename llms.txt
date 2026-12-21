@@ -1,0 +1,16 @@
+# LLM Benchmarks & Leaderboards Directory
+
+> Curated, pure-stdlib Python registry and CLI cataloging LLM evaluation benchmarks, open datasets, and public leaderboards across knowledge, reasoning, math, coding, multimodal, and agentic tasks.
+
+## Core Documentation & Specs
+
+- [README.md](README.md): Auto-generated benchmark directory tables, quick-start CLI commands, and Multi-Silo Analog `0-100` Org Brain ecosystem links.
+- [SKILL.md](SKILL.md): Agent skill instructions, deterministic CLI workflows, and continuous `0-100%` analog confidence calibration (`70%` Default Usable Confidence).
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Prior-art acknowledgments for benchmark authors, dataset maintainers, and clean-room MIT stdlib implementation notes.
+- [LICENSE](LICENSE): MIT license governing the repository code and catalog metadata structure.
+
+## Source Modules
+
+- [data.py](data.py): Typed `Category` enum and `Benchmark` dataclass registry entries.
+- [main.py](main.py): Zero-dependency `bench-dir` CLI (`list`, `search`, `categories`, `stats`, `export`, `generate`).
+- [report.py](report.py): Deterministic `README.md` Markdown generator.

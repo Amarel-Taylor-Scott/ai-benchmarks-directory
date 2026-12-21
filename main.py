@@ -1,4 +1,4 @@
-"""LLM Benchmarks & Leaderboards Directory — CLI.
+"""LLM Benchmarks & Leaderboards Directory - CLI.
 
 Search, filter, and export a curated registry of LLM benchmarks/leaderboards,
 and regenerate the README from it.

@@ -2,13 +2,13 @@
 
 This is a curated directory of public **LLM benchmarks, datasets & leaderboards**.
 Listings are pointers to canonical papers/datasets/leaderboards (name, maintainer,
-category, status) — no datasets or third-party content are vendored.
+category, status) - no datasets or third-party content are vendored.
 
 ## Add or update an entry
 
-1. Edit [`data.py`](data.py) — add a `Benchmark(...)` with the correct category,
+1. Edit [`data.py`](data.py) - add a `Benchmark(...)` with the correct category,
    the maintainer, the `open` flag, a `status` (license, or `"Open dataset"` /
-   `"Leaderboard"`), a short note, and the canonical link. Don't guess a license —
+   `"Leaderboard"`), a short note, and the canonical link. Don't guess a license -
    use `"Open dataset"` if unsure. Omit anything you can't verify.
 2. Run `python main.py generate` to refresh `README.md`.
 3. Run `pytest -q`.
@@ -16,7 +16,7 @@ category, status) — no datasets or third-party content are vendored.
 
 ## Quality bar
 
-- Catalog the **benchmarks themselves** — not the eval frameworks/harnesses that
+- Catalog the **benchmarks themselves** - not the eval frameworks/harnesses that
   run them.
 - Link the canonical source; categorize accurately; respect each benchmark's own
   license and intended use.
