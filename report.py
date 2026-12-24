@@ -101,8 +101,7 @@ def generate() -> str:
                "Score benchmark specs, policies, and research claims across continuous `0-100%` "
                "analog confidence levels (`70%` / `70/100` Default Usable Confidence) and surface "
                "cross-silo epistemic contention.")
-    out.append("- **[Hosted Multi-Workspace Org Brain Vaults](https://teleionlabs.com/pricing)**: "
-               "Free Sandbox + Pro/Team/Agency vaults with managed OAuth 2.1 MCP endpoints.\n")
+    out.append("- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.\n")
 
     out.append("## License\n")
     out.append("[MIT](LICENSE) © Amarel Taylor Scott. Catalog metadata only; each benchmark's own "

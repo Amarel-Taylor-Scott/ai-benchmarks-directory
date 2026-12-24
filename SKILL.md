@@ -51,4 +51,4 @@ When synthesizing benchmark outcomes, dataset provenance, and contamination sign
 - Zero-install browser exploration: [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)
 - Live multi-silo reference graph: [Teleion Labs GitHub Org Brain](https://teleionlabs.com/examples/github-org-brain)
 - Document confidence and contention scoring: [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)
-- Managed workspaces: [Free Sandbox + Pro/Team/Agency vaults](https://teleionlabs.com/pricing)
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.

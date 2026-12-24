@@ -1,0 +1,18 @@
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:Amarel-Taylor-Scott/pacer-ach-safety-verifier", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:hendrycks/math", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:idavidrein/gpqa", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:openai/grade-school-math", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:openai/human-eval", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:suzgunmirac/big-bench-hard", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:sylinrl/truthfulqa", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "to": "github:thudm/agentbench", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-benchmarks-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-benchmarks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

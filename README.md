@@ -101,7 +101,7 @@ Pair benchmark selection with continuous `0-100%` analog confidence scoring, epi
 - **[Interactive GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)**: Zero-install browser playground exploring continuous `0-100%` analog confidence bands.
 - **[Teleion Labs GitHub Org Brain Reference](https://teleionlabs.com/examples/github-org-brain)**: Live multi-silo repository knowledge graph with continuous confidence calibration.
 - **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)**: Score benchmark specs, policies, and research claims across continuous `0-100%` analog confidence levels (`70%` / `70/100` Default Usable Confidence) and surface cross-silo epistemic contention.
-- **[Hosted Multi-Workspace Org Brain Vaults](https://teleionlabs.com/pricing)**: Free Sandbox + Pro/Team/Agency vaults with managed OAuth 2.1 MCP endpoints.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.
 
 ## License
 
